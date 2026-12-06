@@ -1,0 +1,666 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F3EEE8;
+    color: #111111;
+    font-family: Arial, sans-serif;
+}
+
+span {
+    color: #FF5900;
+}
+
+p {
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #111111;
+}
+
+
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+}
+
+nav li {
+    margin-left: 30px;
+}
+
+nav a {
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #FF5900;
+}
+
+
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 6%;
+}
+
+.texte-banniere {
+    width: 45%;
+}
+
+.image-banniere {
+    width: 50%;
+}
+
+.image-banniere img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+header h1 {
+    font-size: 75px;
+    line-height: 1;
+    margin: 20px 0;
+}
+
+header p {
+    margin-bottom: 25px;
+}
+
+header a {
+    display: inline-block;
+    background-color: #FF5900;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header a:hover {
+    background-color: #111111;
+    transform: scale(1.05);
+}
+
+.sous-titre {
+    color: #FF5900;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+
+section {
+    padding: 60px 6%;
+}
+
+section h2 {
+    font-size: 42px;
+    margin: 15px 0 30px;
+}
+
+.articles {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.articles article {
+    width: 48%;
+    background-color: white;
+    padding: 35px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.articles article:last-child {
+    background-color: #111111;
+    color: white;
+}
+
+.numero {
+    font-size: 45px;
+    font-weight: bold;
+    color: #FF5900;
+}
+
+article h3 {
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+article p {
+    margin-bottom: 15px;
+}
+
+.articles article:hover {
+    transform: translateY(-8px);
+}
+
+
+
+
+#metiers {
+    background-color: #111111;
+    color: white;
+}
+
+.liste-metiers {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.liste-metiers article {
+    width: 31%;
+    background-color: #F3EEE8;
+    color: #111111;
+    padding: 30px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.liste-metiers article:hover {
+    transform: translateY(-10px);
+}
+
+.liste-metiers h4 {
+    color: #FF5900;
+    border-top: 1px solid gray;
+    padding-top: 15px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+
+
+aside {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #F3EEE8;
+    padding: 60px 6%;
+    text-align: center;
+}
+
+aside h2 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+aside p {
+    margin-bottom: 20px;
+}
+
+aside iframe {
+    width: 80%;
+    height: 450px;
+    border: none;
+    border-radius: 20px;
+    margin: 25px 0;
+    box-shadow: 0 5px 20px gray;
+}
+
+aside p:last-child {
+    font-size: 14px;
+    color: #555555;
+}
+
+
+
+
+footer {
+    background-color: #111111;
+    color: white;
+    padding: 40px 6%;
+    text-align: center;
+}
+
+footer h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+footer h3 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+footer ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style-type: none;
+}
+
+footer li {
+    margin: 10px 20px;
+}
+
+footer a {
+    color: white;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #FF5900;
+}
+
+footer p:last-child {
+    border-top: 1px solid gray;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 13px;
+    color: #CCCCCC;
+}
+
+
+
+
+.bloc-competences {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.image-competences {
+    width: 45%;
+}
+
+.image-competences img {
+    width: 100%;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.image-competences img:hover {
+    transform: scale(1.03);
+}
+
+.bloc-competences article {
+    width: 48%;
+}
+
+.bloc-competences li {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-left: 4px solid #FF5900;
+    border-radius: 8px;
+    list-style-type: none;
+    transition: 0.3s;
+}
+
+.bloc-competences li:hover {
+    background-color: #111111;
+    color: white;
+    transform: translateX(5px);
+}
+
+
+
+
+#metiers.section-metiers {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #F3EEE8;
+    color: #111111;
+    padding: 65px 4%;
+}
+
+
+
+
+#metiers .metiers-entete {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+#metiers .metiers-entete .sous-titre {
+    margin-bottom: 10px;
+}
+
+#metiers .metiers-entete h2 {
+    width: 100%;
+    color: #111111;
+    text-align: center;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+#metiers .metiers-intro {
+    width: 100%;
+    color: #555555;
+    font-size: 17px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+
+
+
+#metiers .metiers-cartes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    width: 100%;
+}
+
+#metiers .metiers-cartes .metier-carte {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+
+    background-color: white;
+    color: #111111;
+
+    padding: 30px;
+    border: 1px solid #EEE0D5;
+    border-radius: 22px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+
+    transition: 0.4s;
+}
+
+
+
+
+#metiers .metiers-cartes .metier-carte:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 12px 25px rgba(255, 85, 0, 0.15);
+}
+
+
+
+
+#metiers .metier-carte .numero {
+    color: #FF5900;
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+
+
+#metiers .metier-carte h3 {
+    color: #111111;
+    font-size: 23px;
+    margin: 10px 0 20px;
+}
+
+
+
+
+#metiers .metier-carte .description-metier {
+    color: #555555;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+
+
+#metiers .metier-carte h4 {
+    color: #FF5900;
+    font-size: 17px;
+
+    border-top: 1px solid #DDDDDD;
+
+    padding-top: 20px;
+    margin: 0 0 15px;
+}
+
+#metiers .metier-carte ul {
+    padding-left: 22px;
+    margin-bottom: 25px;
+}
+
+#metiers .metier-carte li {
+    color: #444444;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+
+
+
+#metiers .impact-metier {
+    background-color: #FFF1E8;
+    border-left: 4px solid #FF5900;
+    border-radius: 10px;
+
+    padding: 17px;
+
+    color: #444444;
+    line-height: 1.7;
+
+    margin-top: auto;
+}
+
+#metiers .impact-metier strong {
+    color: #FF5900;
+}
+
+
+
+
+@keyframes apparition {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.texte-banniere {
+    animation: apparition 1s;
+}
+
+.image-banniere {
+    animation: apparition 2s;
+}
+
+
+
+
+@media screen and (max-width: 900px) {
+
+    #metiers .metiers-cartes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    nav li {
+        margin: 10px;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .texte-banniere,
+    .image-banniere {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 45px;
+    }
+
+    .image-banniere {
+        margin-top: 30px;
+    }
+
+    section h2,
+    aside h2 {
+        font-size: 30px;
+    }
+
+    .articles,
+    .liste-metiers {
+        flex-direction: column;
+    }
+
+    .articles article,
+    .liste-metiers article {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .bloc-competences {
+        flex-direction: column;
+    }
+
+    .image-competences,
+    .bloc-competences article {
+        width: 100%;
+    }
+
+    .bloc-competences article {
+        margin-top: 25px;
+    }
+
+    aside iframe {
+        width: 100%;
+        height: 250px;
+    }
+
+    footer ul {
+        flex-direction: column;
+    }
+
+}
+
+
+
+
+@media screen and (max-width: 600px) {
+
+    #metiers.section-metiers {
+        padding: 40px 5%;
+    }
+
+    #metiers .metiers-cartes {
+        grid-template-columns: 1fr;
+    }
+
+    #metiers .metiers-entete h2 {
+        font-size: 28px;
+    }
+
+    #metiers .metiers-cartes .metier-carte {
+        padding: 22px;
+    }
+
+}
+
+
+
+.navigation-pages {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 45px 6%;
+    background-color: #F3EEE8;
+}
+
+.btn-navigation {
+    display: inline-block;
+    background-color: #FF5900;
+    color: white !important;
+    padding: 16px 30px;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 5px 18px rgba(255, 89, 0, 0.30);
+    transition: all 0.3s ease;
+}
+
+.btn-navigation:hover {
+    background-color: #171717;
+    color: white !important;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(255, 89, 0, 0.35);
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    .navigation-pages {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 30px 5%;
+    }
+
+    .btn-navigation {
+        text-align: center;
+        width: 100%;
+    }
+
+}
+/*www*/
